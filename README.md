@@ -1,4 +1,4 @@
-# Hi, I'm Uzochi! 👋
+# Hi, I'm Uzochi Presly 👋
 
 An entry-level analyst with hands-on experience deploying defensive infrastructure, analyzing system logs, and researching active CVE vulnerabilities. Thankfully, I've been enabled to build isolated security labs to simulate threats and optimize enterprise detection rules. 
 
