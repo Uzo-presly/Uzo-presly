@@ -6,6 +6,6 @@ Currently looking for an opportunity to apply these skills in a professional Sec
 
 ## 🛠️ Tech Stack & Labs
 * **SIEM / Monitoring:** Wazuh, Log Analysis, Rule Tuning
-* **OS / Platforms:** Linux (Ubuntu/Debian/RHEL), Windows Event Viewer
+* **OS / Platforms:** Linux (Ubuntu/Debian), Windows Event Viewer
 * **Scripting / Automation:** Bash, PowerShell (Automated Frameworks)
 * **Research:** Vulnerability Analysis, CVE Tracking, Threat Intelligence
