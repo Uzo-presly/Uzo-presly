@@ -1,11 +1,5 @@
 # Hi, I'm Uzochi Presly 👋
 
-An entry-level analyst with hands-on experience deploying defensive infrastructure, analyzing system logs, and researching active CVE vulnerabilities. Thankfully, I've been enabled to build isolated security labs to simulate threats and optimize enterprise detection rules. 
-
-Currently looking for an opportunity to apply these skills in a professional Security Operations Center (SOC) environment.
-
-## 🛠️ Tech Stack & Labs
-* **SIEM / Monitoring:** Wazuh, Log Analysis, Rule Tuning
-* **OS / Platforms:** Linux (Ubuntu/Debian), Windows Event Viewer
-* **Scripting / Automation:** Bash, PowerShell (Automated Frameworks)
-* **Research:** Vulnerability Analysis, CVE Tracking, Threat Intelligence
+I am a cybersecurity-focused professional and 3D artist with hands-on experience in operations management, project delivery, systems coordination, and technical problem-solving. My background spans infrastructure projects, service operations, entrepreneurship, and digital systems—giving me a practical understanding of how real organizations function and how to execute complex tasks reliably.
+On the technical security side, I focus on risk management, Linux systems, threat detection, incident response, and web security. Alongside my security work, I bring a strong foundation in 3D modeling and visual design. I originally built my 3D foundation using Autodesk 3ds Max before transitioning to Blender, drawn to its open-source accessibility, rapid innovation, and powerful rendering capabilities.
+Whether securing digital infrastructure, coordinating remote projects, or building and lighting 3D assets, I thrive on learning new tools, solving intricate technical problems, and delivering high-quality work. I am currently open to remote opportunities in cybersecurity, project coordination, and 3D modeling/rendering.
